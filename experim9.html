@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chennu Rohith | Personal Portfolio</title>
+
+    <style>
+        /* Basic Settings */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        header {
+            background: #111c30;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #0b1120, #172b49);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero h3 {
+            color: #94a3b8;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #cbd5e1;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 28px;
+            background: #38bdf8;
+            color: #07111f;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #0ea5e9;
+        }
+
+        /* Common Sections */
+        section {
+            padding: 65px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 30px;
+            color: #38bdf8;
+            margin-bottom: 35px;
+        }
+
+        .content {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+            color: #cbd5e1;
+        }
+
+        /* Cards */
+        .cards {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card {
+            background: #17243a;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #263b58;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #38bdf8;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        /* Skills */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .skills span {
+            background: #17243a;
+            border: 1px solid #38bdf8;
+            color: #38bdf8;
+            padding: 12px 25px;
+            border-radius: 25px;
+        }
+
+        /* Career Goal */
+        .goal {
+            background: #17243a;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+            border-left: 4px solid #38bdf8;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            max-width: 600px;
+            margin: auto;
+            background: #17243a;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            border: 1px solid #334155;
+            border-radius: 5px;
+            background: #0b1120;
+            color: white;
+            font-size: 15px;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 13px;
+            background: #38bdf8;
+            border: none;
+            border-radius: 5px;
+            color: #07111f;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background: #0ea5e9;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            background: #111c30;
+            padding: 20px;
+            color: #94a3b8;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            section {
+                padding: 50px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h2>Rohith.</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <h3>Hello, Welcome to My Portfolio</h3>
+
+        <h1>I'm <span>Chennu Rohith</span></h1>
+
+        <h3>B.Tech 1st Year Student | CSE - AI & ML</h3>
+
+        <p>
+            A passionate learner who loves technology,
+            coding and exploring new things.
+            I am interested in Artificial Intelligence
+            and Machine Learning.
+        </p>
+
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </section>
+
+    <!-- About Me -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="content">
+            <p>
+                My name is Chennu Rohith. I am a B.Tech
+                1st Year student studying Computer Science
+                and Engineering with Artificial Intelligence
+                and Machine Learning at Dr. RVR NRI University.
+
+                I am a passionate learner who loves technology
+                and exploring new things. I enjoy learning
+                programming and developing my technical skills.
+                My aim is to become a successful AI Engineer.
+            </p>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2 class="section-title">Education</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>B.Tech</h3>
+                <p>Computer Science and Engineering</p>
+                <p>Specialization: AI & ML</p>
+                <p>1st Year</p>
+                <p>Dr. RVR NRI University</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Python</span>
+            <span>Artificial Intelligence</span>
+            <span>Machine Learning</span>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A personal website created using
+                    HTML and CSS to showcase my profile,
+                    skills and interests.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>College Website</h3>
+                <p>
+                    A beginner-friendly college website
+                    project developed using web technologies.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Student Dashboard</h3>
+                <p>
+                    A student academic dashboard project
+                    designed to display academic information.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section id="hobbies">
+        <h2 class="section-title">My Hobbies</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Cricket</h3>
+                <p>I enjoy playing and watching cricket.</p>
+            </div>
+
+            <div class="card">
+                <h3>Coding</h3>
+                <p>I love learning programming and creating projects.</p>
+            </div>
+
+            <div class="card">
+                <h3>Music</h3>
+                <p>I enjoy listening to music in my free time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Goal -->
+    <section id="goal">
+        <h2 class="section-title">Career Goal</h2>
+
+        <div class="goal">
+            <h3 style="color:#38bdf8;">
+                My Dream – AI Engineer
+            </h3>
+
+            <p>
+                My goal is to become a successful Artificial
+                Intelligence and Machine Learning Engineer.
+                I want to develop innovative AI applications,
+                improve my technical knowledge and build
+                solutions that help people.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="content">
+            <p><strong>Name:</strong> Chennu Rohith</p>
+            <p><strong>College:</strong> Dr. RVR NRI University</p>
+            <p><strong>Branch:</strong> CSE - AI & ML</p>
+            <p><strong>Location:</strong> Vijayawada, Andhra Pradesh</p>
+        </div>
+
+        <br>
+
+        <!-- Submission Form -->
+        <form class="contact-form"
+              action="mailto:yourmail@example.com"
+              method="post"
+              enctype="text/plain">
+
+            <h3 style="text-align:center; color:#38bdf8;">
+                Send Me a Message
+            </h3>
+
+            <input type="text"
+                   name="Name"
+                   placeholder="Enter Your Name"
+                   required>
+
+            <input type="email"
+                   name="Email"
+                   placeholder="Enter Your Email"
+                   required>
+
+            <input type="text"
+                   name="Subject"
+                   placeholder="Enter Subject"
+                   required>
+
+            <textarea name="Message"
+                      rows="5"
+                      placeholder="Write Your Message"
+                      required></textarea>
+
+            <button type="submit">Submit Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Chennu Rohith | Personal Portfolio</p>
+        <p>Designed with HTML & Internal CSS</p>
+        <p>Vijayawada, Andhra Pradesh, India</p>
+    </footer>
+
+<div style="margin-top:20px; color:#38bdf8; font-size:17px;">
+    📍 Vijayawada, Andhra Pradesh, India
+</div>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Vijayawada%2C+Andhra+Pradesh"
+   target="_blank"
+   class="btn">
+   View My Location
+</a>
+
+
+</body>
+</html>
